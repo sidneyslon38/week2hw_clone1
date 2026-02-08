@@ -17,8 +17,8 @@
     <div class="footer-logo">
       <a href="https://www.journalism.cuny.edu/">
         <img 
-          src="{base}/cuny-footer-logo.svg" 
-          alt="Craig Newmark Graduate School of Journalism at CUNY"
+          src="{base}/CLONE NEWMARK GRADUATE.png" 
+          alt="Clone Newmark Graduate School of Journalism at CUNY"
           class="cuny-logo"
         />
       </a>
